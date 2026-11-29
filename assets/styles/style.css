@@ -1,0 +1,186 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Inter", sans-serif;
+    color: #005B79;
+}
+
+main{
+    display: grid;
+    grid-template-rows: 611px 421px 880px 433px 572px 737px 348px;
+    grid-template-areas: "inicial" "comofunciona" "doseujeito" "rotinaleve" "semroupasuja" "contato" "rodape";
+    margin-top: 104px;
+}
+
+header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    z-index: 1000;
+    height: fit-content;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    background: #fff;
+}
+
+header img{
+    height: 104px;
+    width: 104px;
+}
+
+#titulo{
+    font-size: 14px;
+    font-weight: 600;
+}
+
+#navigation ul{
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    gap: 32px;
+}
+a{
+    color: inherit;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+#navigation ul li a:visited{
+    color: inherit;
+}
+
+#navigation{
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.botao{
+    font-size: 20px;
+    font-weight: 700;
+    color: #fff;
+    background: #007DA3;
+    height: fit-content;
+    width: fit-content;
+    padding: 18px;
+    border-radius: 14px;
+}
+
+.botao a i{
+    padding-left: 10px;
+}
+
+#inicial{
+    grid-area: inicial;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 72px;
+    background: #EAF9FE;
+    border: 1px solid #000;
+    padding: 120px 60px 120px 60px;
+}
+
+#inicial-left{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    width: 552px;
+}
+
+#inicial-right{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#p1-inicial{
+    font-size: 12px;
+    font-weight: 700;
+}
+
+#p2-inicial{
+    font-size: 60px;
+    font-weight: 700;
+}
+
+#p3-inicial{
+    font-size: 20px;
+    font-weight: 400;
+}
+
+#p4-inicial{
+    color: #486977;
+    font-size: 12px;
+    font-weight: 500;
+    text-align: center;
+}
+
+#legenda-inicial{
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    font-weight: bold;
+    background: #CCF2F5;
+    padding: 14px;
+    border-radius: 12px;
+}
+
+#comofunciona{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    padding: 120px 72px 120px 72px;
+}
+
+#p1-comofunciona{
+    color: #486977;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+#p2-comofunciona{
+    font-size: 40px;
+    font-weight: bold;
+}
+
+#container-cards{
+    display: flex;
+    justify-content: space-between;
+    gap: 28px;
+}
+
+.num-card{
+    background: #00B6C3;
+    font-size: 15px;
+    font-weight: bold;
+    height: fit-content;
+    width: fit-content;
+    padding: 10px;
+    border-radius: 16px;
+}
+
+.cards{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.p1-cards{
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.p2-cards{
+    font-size: 14px;
+    font-weight: 400;
+}
+
+#doseujeito{
+    background: #EAF9FE;
+}
