@@ -8,7 +8,7 @@ Foi desenvolvido um site para um cliente fictício, a lavanderia E Lavamos Nós.
 
 ## Nome dos integrantes
 
-Gabriel Souza Pantuza 
-Jeniffer Paloma Guidotte
-João Pedro de Mello 
-Paulo Alexandre de Oliveira
+Gabriel Souza Pantuza  
+Jeniffer Paloma Guidotte  
+João Pedro de Mello  
+Paulo Alexandre de Oliveira  
