@@ -133,18 +133,31 @@
             <div id="container-estimativa">
                 <div id="lista-roupas">
                     <h4>O que vamos cuidar hoje?</h4>
-                    <div class="card-item">
-                        <select name="novo-item" id="nome-item">
-                            <option value="">Selecione uma peça</option>
-                            <option value="camiseta">Camiseta</option>
-                        </select>
-                        <div class="container-quantidade">
-                            <input class="botao-quantidade" type="button" value="-">
-                            <input type="number" name="qtdItem" id="qtdItem" min="1" max="10" value="1">
-                            <input class="botao-quantidade" type="button" value="+">
+
+                    <div id="itens-selecionados">
+                        <div class="card-item">
+                            <select name="novo-item" class="nome-item" onchange="atualizarEstimativa()">
+                                <option value="" data-preco="0">Selecione uma peça</option>
+                                <option value="Camiseta / Regata" data-preco="12.00">Camiseta / Regata — R$ 12,00</option>
+                                <option value="Calça Jeans / Sarja" data-preco="18.00">Calça Jeans / Sarja — R$ 18,00</option>
+                                <option value="Bermuda / Shorts" data-preco="14.00">Bermuda / Shorts — R$ 14,00</option>
+                                <option value="Camisa Social" data-preco="16.00">Camisa Social — R$ 16,00</option>
+                                <option value="Terno Completo (Paletó + Calça)" data-preco="55.00">Terno Completo  — R$ 55,00</option>
+                                <option value="Vestido de Festa" data-preco="65.00">Vestido de Festa — R$ 65,00</option>
+                                <option value="Casaco / Jaqueta" data-preco="35.00">Casaco / Jaqueta — R$ 35,00</option>
+                                <option value="Lençol (Casal / Queen)" data-preco="22.00">Lençol (Casal / Queen) — R$ 22,00</option>
+                                <option value="Edredom (Casal)" data-preco="45.00">Edredom (Casal) — R$ 45,00</option>
+                                <option value="Toalha de Banho" data-preco="10.00">Toalha de Banho — R$ 10,00</option>
+                            </select>
+                            <div class="container-quantidade">
+                                <input class="botao-quantidade" type="button" value="-" onclick="alterarQtd(this, -1)">
+                                <input type="number" name="qtdItem" class="qtd-item" min="1" max="10" value="1" onchange="atualizarEstimativa()">
+                                <input class="botao-quantidade" type="button" value="+" onclick="alterarQtd(this, 1)">
+                            </div>
                         </div>
                     </div>
                     <hr>
+                    <input type="button" id="botao-add" value="Adicionar mais itens" onclick="adicionarItem()">
                 </div>
                 
                 <div id="container-valores">
@@ -188,7 +201,7 @@
                 <div class="card-perguntas">
                     <div class="pergunta">
                         <p>Qual é o prazo de entrega?</p>
-                        <p class="exibe-oculta">+</p>
+                        <p class="exibe-oculta" onclick="alternarResposta(this)">+</p>
                     </div>
                     <p class="resposta">Depende do serviço e do seu endereço. A previsão aparece ao consultar o CEP e escolher a coleta.</p>
                     <hr>
@@ -197,7 +210,7 @@
                 <div class="card-perguntas">
                     <div class="pergunta">
                         <p>Vocês atendem meu bairro?</p>
-                        <p class="exibe-oculta">+</p>
+                        <p class="exibe-oculta" onclick="alternarResposta(this)">+</p>
                     </div>
                     <p class="resposta">Consulte seu CEP para conferir a disponibilidade de coleta e entrega na sua região.</p>
                     <hr>
@@ -206,7 +219,7 @@
                 <div class="card-perguntas">
                     <div class="pergunta">
                         <p>E as peças delicadas?</p>
-                        <p class="exibe-oculta">+</p>
+                        <p class="exibe-oculta" onclick="alternarResposta(this)">+</p>
                     </div>
                     <p class="resposta">Cada tecido pede um cuidado. Informe quais peças precisam de atenção especial para orientarmos sobre o tratamento indicado.</p>
                     <hr>
@@ -215,7 +228,7 @@
                 <div class="card-perguntas">
                     <div class="pergunta">
                         <p>O preço pode mudar?</p>
-                        <p class="exibe-oculta">+</p>
+                        <p class="exibe-oculta" onclick="alternarResposta(this)">+</p>
                     </div>
                     <p class="resposta">O valor depende do tipo de peça e do cuidado necessário. Para confirmar o orçamento, informe esses detalhes ao fazer o pedido.</p>
                     <hr>
@@ -224,7 +237,7 @@
                 <div class="card-perguntas">
                     <div class="pergunta">
                         <p>E se uma peça for danificada?</p>
-                        <p class="exibe-oculta">+</p>
+                        <p class="exibe-oculta" onclick="alternarResposta(this)">+</p>
                     </div>
                     <p class="resposta">Entre em contato com o atendimento e envie fotos da peça. Assim, podemos avaliar o ocorrido e orientar você sobre os próximos passos.</p>
                     <hr>
@@ -233,7 +246,7 @@
                  <div class="card-perguntas">
                     <div class="pergunta">
                         <p>Como posso pagar?</p>
-                        <p class="exibe-oculta">+</p>
+                        <p class="exibe-oculta" onclick="alternarResposta(this)">+</p>
                     </div>
                     <p class="resposta">Confira as formas de pagamento disponíveis ao finalizar o pedido. Se tiver alguma dúvida, fale com o atendimento.</p>
                     <hr>
@@ -259,7 +272,7 @@
                         
                         <div class="campo-form">
                             <label for="telefone">Telefone para retorno</label>
-                            <input type="tel" placeholder="(00) 0000-0000" id="telefone" name="telefone" pattern="^\(?\d{2}\)?\s?(?:9\d{4}|\d{4})-?\d{4}$" required>
+                            <input type="tel" placeholder="(00) 0000-0000" id="telefone" name="telefone" pattern="^\(?\d{2}\)?\s?(?:9\d{4}|\d{4})-?\d{4}$" required oninput="formatarTelefone(this)">
                         </div>
                     </div>
 
@@ -270,7 +283,7 @@
 
                     <div class="campo-form">
                         <label for="mensagem">Sua mensagem</label>
-                        <textarea name="mensagem" id="mensagem" name="mensagem" placeholder="Conte sua dúvida aqui" required></textarea>
+                        <textarea id="mensagem" name="mensagem" placeholder="Conte sua dúvida aqui" required></textarea>
                     </div>
 
                     <input type="submit" value="Enviar minha dúvida →" id="botao">
@@ -295,5 +308,7 @@
             </div>
         </footer>
     </main>
+
+    <script src="./assets/scripts/script.js"></script>
 </body>
 </html>

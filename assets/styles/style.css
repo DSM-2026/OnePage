@@ -266,17 +266,41 @@ a{
     height: 30px;
 }
 
-#qtdItem{
+#botao-add{
+    display: flex;
+    flex-direction: column;
+    font-size: 16px;
+    color: #073E55;
+    width: 200px;
+    height: 30px;
+}
+
+#itens-selecionados {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.qtd-item{
     width: 40px;
     text-align: center;
     -moz-appearance: textfield;
     appearance: textfield;
 }
 
-#qtdItem::-webkit-outer-spin-button,
-#qtdItem::-webkit-inner-spin-button {
+.qtd-item::-webkit-outer-spin-button,
+.qtd-item::-webkit-inner-spin-button {
   -webkit-appearance: none;
   margin: 0;
+}
+
+.botao-quantidade, #botao-add {
+    cursor: pointer;
+}
+
+#botao-add:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
 }
 
 .container-quantidade{
@@ -431,9 +455,18 @@ a{
     padding-bottom: 10px;
 }
 
-.resposta{
+.resposta {
     font-size: 15px;
-    display: none;
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    transition: max-height 0.35s ease, opacity 0.3s ease, padding-bottom 0.35s ease;
+}
+
+.resposta.aberta {
+    max-height: 200px;
+    opacity: 1;
+    padding-bottom: 16px;
 }
 
 .exibe-oculta{
@@ -641,6 +674,15 @@ footer{
         flex-direction: row;
     }
 
+    .card-item{
+        display: flex;
+        gap: 10px;
+    }
+
+    .card-item select{
+        font-size: 14px;
+    }
+
     #doseujeito{
         flex-direction: column;
         padding: 28px 18px 36px 28px;
@@ -657,6 +699,14 @@ footer{
     #container-estimativa{
         flex-direction: column;
         padding: 0;
+    }
+
+    #lista-roupas{
+        padding: 24px 10px;
+    }
+
+    .nome-item{
+        width: 100%;
     }
 
     #container-valores{
@@ -754,6 +804,16 @@ footer{
     #comofunciona{
         padding: 40px 24px;
     }
+
+    .card-item{
+        display: flex;
+        gap: 10px;
+    }
+
+    .card-item select{
+        font-size: 14px;
+    }
+
 
     #doseujeito{
         padding: 40px 24px;
