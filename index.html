@@ -1,285 +1,314 @@
 <!DOCTYPE html>
 <html lang="pt-br">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lavanderia | E lavamos nós</title>
     <link rel="shortcut icon" href="./assets/images/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="./assets/styles/style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="./assets/css/global.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <title>Lavanderia | E lavamos nós </title>
 </head>
-
 <body>
-    <!-- ===== Cabeçalho ===== -->
-    <header class="cabecalho">
-        <img class="cabecalho__logo" src="https://placehold.co/104x104" alt="Logo E lavamos nós">
-        <p class="cabecalho__slogan">LAVANDERIA ONLINE<br>COLETA E ENTREGA</p>
-        <nav class="cabecalho__nav">
-            <a href="#como-funciona">Como funciona</a>
-            <a href="#contato">Contato</a>
-            <a href="#duvidas">Dúvidas</a>
+    <header>
+        <img src="./assets/images/logotipo.jpeg" alt="Logotipo da lavanderia E Lavamos Nós">
+
+        <div id="titulo">
+            <h1>
+                LAVANDERIA ONLINE
+            </h1>
+            <h2>
+                COLETA E ENTREGA
+            </h2>
+        </div>
+
+        <nav id="navigation">
+            <ul>
+                <li><a href="#comofunciona">Como funciona</a></li>
+                <li><a href="#contato">Contato</a></li>
+                <li><a href="#semroupasuja">Dúvidas</a></li>
+            </ul>
         </nav>
-        <a class="btn btn--primario" href="#simulador">Simular meu pedido ↗</a>
+
+        <div class="botao">
+                <a href="#doseujeito">Simular meu pedido<i class="fa-solid fa-square-arrow-up-right"></i></a>
+        </div>
     </header>
 
     <main>
-        <!-- ===== Hero ===== -->
-        <section class="hero">
-            <div class="hero__texto">
-                <p class="hero__eyebrow">ROUPA LIMPA. ROTINA LEVE.</p>
-                <h1 class="hero__titulo">A roupa acumula.<br>Sua vida não<br>precisa parar.</h1>
-                <p class="hero__subtitulo">A gente coleta, lava e entrega.<br>Você ganha tempo para o que importa.</p>
-                <a class="btn btn--primario" href="#simulador">Simular meu pedido ↗</a>
-                <p class="hero__nota">Sem cadastro para simular. Sem complicação.</p>
+        <section id="inicial">
+            <div id="inicial-left">
+                <h3 id="titulo-inicial">ROUPA LIMPA, ROTINA LEVE.</h3>
+
+                <p id="p1-inicial">A roupa acumula.<br>Sua vida não<br>precisa parar</p>
+                <p id="p2-inicial">A gente coleta, lava e entrega.<br>Você ganha tempo para o que importa.</p>
+                <div class="botao">
+                    <a href="#doseujeito">Simular meu pedido<i class="fa-solid fa-square-arrow-up-right"></i></a>
+                </div>
+                <p id="p3-inicial">
+                    Sem cadastro para simular. Sem complicação
+                </p>
             </div>
-            <div class="hero__midia">
-                <img class="hero__imagem" src="https://placehold.co/574x418" alt="Roupas limpas e dobradas">
-                <div class="hero__selo">
-                    <span>NA SUA PORTA</span>
-                    <span>Da coleta à entrega.</span>
+
+            <div id="inicial-right">
+                <img src="./assets/images/cesto-roupas.png" alt="Imagem de um cesto com roupas limpas">
+                <div id="legenda-inicial">
+                    <p>NA SUA PORTA</p>
+                    <P>Da coleta à entrega</P>
                 </div>
             </div>
         </section>
 
-        <!-- ===== 01 / Como funciona ===== -->
-        <section class="secao como-funciona" id="como-funciona">
-            <p class="eyebrow">01 / COMO FUNCIONA</p>
-            <h2 class="titulo">Você separa.<br>A gente resolve.</h2>
-            <ol class="passos">
-                <li class="passo">
-                    <span class="passo__numero">01</span>
-                    <div class="passo__texto">
-                        <h3 class="passo__titulo">Coletamos na sua porta</h3>
-                        <p class="passo__descricao">Escolha a melhor janela disponível.</p>
+        <section id="comofunciona">
+            <h3 class="titulo-secao">01/COMO FUNCIONA</h3>
+
+            <P class="slogan-secao">
+                Você separa.<br>A gente resolve.
+            </P>
+            <div id="container-cards">
+                <div class="cards">
+                    <div class="num-card">01</div>
+                    <div class="texto-cards">
+                        <p class="p1-cards">
+                            Coletamos na sua porta
+                        </p>
+                        <p class="p2-cards">
+                            Escolha a melhor janela disponível.
+                        </p>
                     </div>
-                </li>
-                <li class="passo">
-                    <span class="passo__numero">02</span>
-                    <div class="passo__texto">
-                        <h3 class="passo__titulo">Lavamos com cuidado</h3>
-                        <p class="passo__descricao">O tratamento certo para cada tecido.</p>
+                </div>
+
+                 <div class="cards">
+                    <div class="num-card">02</div>
+                    <div class="texto-cards">
+                        <p class="p1-cards">
+                            Lavamos com cuidado
+                        </p>
+                        <p class="p2-cards">
+                            O tratamento certo para cada tecido.
+                        </p>
                     </div>
-                </li>
-                <li class="passo">
-                    <span class="passo__numero">03</span>
-                    <div class="passo__texto">
-                        <h3 class="passo__titulo">Passamos ou dobramos</h3>
-                        <p class="passo__descricao">Conforme o serviço da sua peça.</p>
+                </div>
+    
+                 <div class="cards">
+                    <div class="num-card">03</div>
+                    <div class="texto-cards">
+                        <p class="p1-cards">
+                            Passamos ou dobramos
+                        </p>
+                        <p class="p2-cards">
+                            Conforme o serviço da sua peça.
+                        </p>
                     </div>
-                </li>
-                <li class="passo">
-                    <span class="passo__numero">04</span>
-                    <div class="passo__texto">
-                        <h3 class="passo__titulo">Entregamos tudo pronto</h3>
-                        <p class="passo__descricao">De volta para você, no prazo combinado.</p>
+                </div>
+
+                 <div class="cards">
+                    <div class="num-card">04</div>
+                    <div class="texto-cards">
+                        <p class="p1-cards">
+                            Entregamos tudo pronto
+                        </p>
+                        <p class="p2-cards">
+                            De volta para você, no prazo combinado.
+                        </p>
                     </div>
-                </li>
-            </ol>
+                </div>
+            </div>
         </section>
 
-        <!-- ===== 02 / Simulador ===== -->
-        <section class="secao simulador" id="simulador">
-            <div class="simulador__topo">
-                <div class="simulador__intro">
-                    <p class="eyebrow">02 / DO SEU JEITO</p>
-                    <h2 class="titulo">Sua pilha de roupa,<br>na ponta do lápis.</h2>
+        <section id="doseujeito">
+            <div id="cabecalho-doseujeito">
+                <div id="cabecalho-doseujeito-left">
+                    <h3 class="titulo-secao">02/DO SEU JEITO</h3>
+                    <p class="slogan-secao">Sua pilha de roupa,<br>na ponta do lápis.</p>
                 </div>
-                <div class="simulador__descricao">
-                    <p>Escolha as peças. A estimativa aparece aqui, sem precisar fazer cadastro.</p>
-                    <p class="aviso-demo">DEMONSTRAÇÃO • preços e prazos ilustrativos</p>
+                <div id="cabecalho-doseujeito-right">
+                    <p id="p1-doseujeito">Escolha as peças. A estimativa aparece aqui, sem precisar fazer cadastro.</p>
+                    <p id="p2-doseujeito">DEMONSTRAÇÃO • preços e prazos ilustrativos</p>
                 </div>
             </div>
 
-            <div class="simulador__conteudo">
-                <div class="pecas">
-                    <h3 class="pecas__titulo">O que vamos cuidar hoje?</h3>
+            <div id="container-estimativa">
+                <div id="lista-roupas">
+                    <h4>O que vamos cuidar hoje?</h4>
 
-                    <div class="abas">
-                        <button class="aba aba--ativa" type="button" data-categoria="dia-a-dia">Dia a dia</button>
-                        <button class="aba" type="button" data-categoria="cama-e-banho">Cama e banho</button>
-                    </div>
-
-                    <div class="peca" data-categoria="dia-a-dia">
-                        <div class="peca__info">
-                            <span class="peca__nome">Camisa social</span>
-                            <span class="peca__preco">R$ 15,00 / peça</span>
-                        </div>
-                        <div class="contador">
-                            <button type="button" aria-label="Remover">−</button>
-                            <span>0</span>
-                            <button type="button" aria-label="Adicionar">+</button>
-                        </div>
-                    </div>
-                    <hr class="divisor">
-
-                    <div class="peca" data-categoria="dia-a-dia">
-                        <div class="peca__info">
-                            <span class="peca__nome">Calça jeans</span>
-                            <span class="peca__preco">R$ 18,00 / peça</span>
-                        </div>
-                        <div class="contador">
-                            <button type="button" aria-label="Remover">−</button>
-                            <span>0</span>
-                            <button type="button" aria-label="Adicionar">+</button>
+                    <div id="itens-selecionados">
+                        <div class="card-item">
+                            <select name="novo-item" class="nome-item" onchange="atualizarEstimativa()">
+                                <option value="" data-preco="0">Selecione uma peça</option>
+                                <option value="Camiseta / Regata" data-preco="12.00">Camiseta / Regata — R$ 12,00</option>
+                                <option value="Calça Jeans / Sarja" data-preco="18.00">Calça Jeans / Sarja — R$ 18,00</option>
+                                <option value="Bermuda / Shorts" data-preco="14.00">Bermuda / Shorts — R$ 14,00</option>
+                                <option value="Camisa Social" data-preco="16.00">Camisa Social — R$ 16,00</option>
+                                <option value="Terno Completo (Paletó + Calça)" data-preco="55.00">Terno Completo  — R$ 55,00</option>
+                                <option value="Vestido de Festa" data-preco="65.00">Vestido de Festa — R$ 65,00</option>
+                                <option value="Casaco / Jaqueta" data-preco="35.00">Casaco / Jaqueta — R$ 35,00</option>
+                                <option value="Lençol (Casal / Queen)" data-preco="22.00">Lençol (Casal / Queen) — R$ 22,00</option>
+                                <option value="Edredom (Casal)" data-preco="45.00">Edredom (Casal) — R$ 45,00</option>
+                                <option value="Toalha de Banho" data-preco="10.00">Toalha de Banho — R$ 10,00</option>
+                            </select>
+                            <div class="container-quantidade">
+                                <input class="botao-quantidade" type="button" value="-" onclick="alterarQtd(this, -1)">
+                                <input type="number" name="qtdItem" class="qtd-item" min="1" max="10" value="1" onchange="atualizarEstimativa()">
+                                <input class="botao-quantidade" type="button" value="+" onclick="alterarQtd(this, 1)">
+                            </div>
                         </div>
                     </div>
-                    <hr class="divisor">
-
-                    <div class="peca" data-categoria="cama-e-banho">
-                        <div class="peca__info">
-                            <span class="peca__nome">Lençol solteiro</span>
-                            <span class="peca__preco">R$ 16,00 / peça</span>
-                        </div>
-                        <div class="contador">
-                            <button type="button" aria-label="Remover">−</button>
-                            <span>0</span>
-                            <button type="button" aria-label="Adicionar">+</button>
-                        </div>
-                    </div>
-                    <hr class="divisor">
-
-                    <div class="peca" data-categoria="cama-e-banho">
-                        <div class="peca__info">
-                            <span class="peca__nome">Toalha de banho</span>
-                            <span class="peca__preco">R$ 12,00 / peça</span>
-                        </div>
-                        <div class="contador">
-                            <button type="button" aria-label="Remover">−</button>
-                            <span>0</span>
-                            <button type="button" aria-label="Adicionar">+</button>
-                        </div>
-                    </div>
-                    <hr class="divisor">
-
-                    <a class="pecas__link" href="#contato">Não achou sua peça? Fale com a gente →</a>
+                    <hr>
+                    <input type="button" id="botao-add" value="Adicionar mais itens" onclick="adicionarItem()">
                 </div>
-
-                <aside class="estimativa">
-                    <p class="estimativa__rotulo">SUA ESTIMATIVA</p>
-                    <div class="estimativa__total">
-                        <span>0 peças</span>
-                        <strong>R$ 0,00</strong>
+                
+                <div id="container-valores">
+                    <h4>SUA ESTIMATIVA</h4>
+                    <div id="container-total">
+                        <p id="total-pecas">Nenhuma peça adicionada</p>
+                        <p id="valor-total">R$ 0,00</p>
                     </div>
                     <p>Serviços selecionados. Logística a consultar.</p>
-                    <div class="cep">
-                        <input type="text" placeholder="Seu CEP" aria-label="Seu CEP">
-                        <button type="button">Consultar →</button>
+                    <div id="cep">
+                        <input type="text" name="cep" placeholder="Seu CEP">
+                        <a href="#">Consultar →</a>
                     </div>
-                    <p>Informe seu CEP para consultar cobertura,<br>taxa de entrega e previsão de prazo.</p>
-                    <a class="btn btn--menta" href="#">Continuar para agendar →</a>
-                    <p class="estimativa__nota">Estimativa sujeita à conferência das peças.<br>Qualquer ajuste depende da sua aprovação.</p>
-                </aside>
-            </div>
-        </section>
-
-        <!-- ===== 03 / Depoimento ===== -->
-        <section class="secao depoimento">
-            <div class="coluna-intro">
-                <p class="eyebrow">03 / ROTINAS MAIS LEVES</p>
-                <h2 class="titulo">Roupa resolvida.<br>Rotina agradecida.</h2>
-                <p class="depoimento__aviso">Exemplo de depoimento. Substituir por um relato real,<br>com autorização, antes da publicação.</p>
-            </div>
-            <figure class="depoimento__card">
-                <span class="depoimento__aspas">“</span>
-                <blockquote>Eu deixava as camisas para o domingo. A coleta em casa tirou uma tarefa enorme da minha semana.</blockquote>
-                <figcaption>RELATO ILUSTRATIVO</figcaption>
-            </figure>
-        </section>
-
-        <!-- ===== 04 / Dúvidas ===== -->
-        <section class="secao duvidas" id="duvidas">
-            <div class="coluna-intro">
-                <p class="eyebrow">04 / SEM ROUPA SUJA PARA TRÁS</p>
-                <h2 class="titulo">Antes de pedir,<br>pode perguntar.</h2>
-            </div>
-            <div class="faq">
-                <div class="faq__item faq__item--aberto">
-                    <p class="faq__pergunta"><span>Qual é o prazo de entrega?</span><span class="faq__icone">−</span></p>
-                    <p class="faq__resposta">Depende do serviço e do seu endereço. A previsão aparece ao consultar o CEP e escolher a coleta.</p>
-                    <hr class="divisor">
-                </div>
-                <div class="faq__item">
-                    <p class="faq__pergunta"><span>Vocês atendem meu bairro?</span><span class="faq__icone">+</span></p>
-                    <hr class="divisor">
-                </div>
-                <div class="faq__item">
-                    <p class="faq__pergunta"><span>E as peças delicadas?</span><span class="faq__icone">+</span></p>
-                    <hr class="divisor">
-                </div>
-                <div class="faq__item">
-                    <p class="faq__pergunta"><span>O preço pode mudar?</span><span class="faq__icone">+</span></p>
-                    <hr class="divisor">
-                </div>
-                <div class="faq__item">
-                    <p class="faq__pergunta"><span>E se uma peça for danificada?</span><span class="faq__icone">+</span></p>
-                    <hr class="divisor">
-                </div>
-                <div class="faq__item">
-                    <p class="faq__pergunta"><span>Como posso pagar?</span><span class="faq__icone">+</span></p>
-                    <hr class="divisor">
+                    <p>Informe seu CEP para consultar cobertura, taxa de entrega e previsão de prazo.</p>
+                    <a href="https://wa.me/1122223333" target="">Continuar para agendar →</a>
+                    <p id="rodape-estimativa">Estimativa sujeita à conferência das peças.<br>Qualquer ajuste depende da sua aprovação.</p>
                 </div>
             </div>
         </section>
 
-        <!-- ===== 06 / Contato ===== -->
-        <section class="secao contato" id="contato">
-            <div class="coluna-intro">
-                <p class="eyebrow">06 / VAMOS CONVERSAR</p>
-                <h2 class="titulo">Tem uma peça<br>fora da curva?</h2>
-                <p class="contato__descricao">Delicados, grandes volumes ou dúvidas sobre cobertura. Conte o que você precisa.</p>
-                <p class="contato__nota">Atendimento humano, no horário comercial.<br>Este formulário não agenda uma coleta.</p>
-                <a class="btn btn--aqua" href="#">Prefere conversar? Ir para o WhatsApp</a>
+        <section id="rotinaleve">
+            <div id="rotinaleve-left">
+                <h3 class="titulo-secao">03/ROTINAS MAIS LEVES</h3>
+                <p class="slogan-secao">Roupa resolvida.<br>Rotina agradecida.</p>
             </div>
 
-            <form class="formulario" action="#" method="post">
-                <div class="formulario__linha">
-                    <div class="campo">
-                        <label for="nome">Como você se chama?</label>
-                        <input id="nome" name="nome" type="text" placeholder="Seu nome" required>
+            <div id="rotinaleve-right">
+                <p id="abre-aspas">“</p>
+                <p>Eu deixava as camisas para o domingo. A coleta em casa tirou uma tarefa enorme da minha semana.</p>
+                <p id="fecha-aspas">”</p>
+            </div>
+        </section>
+
+        <section id="semroupasuja">
+            <div id="semroupasuja-left">
+                <h3 class="titulo-secao">04 / SEM ROUPA SUJA PARA TRÁS</h3>
+                <p class="slogan-secao">Antes de pedir,<br>pode perguntar.</p>
+            </div>
+
+            <div id="semroupasuja-right">
+                <div class="card-perguntas">
+                    <div class="pergunta">
+                        <p>Qual é o prazo de entrega?</p>
+                        <p class="exibe-oculta" onclick="alternarResposta(this)">+</p>
                     </div>
-                    <div class="campo">
-                        <label for="whatsapp">WhatsApp para retorno</label>
-                        <input id="whatsapp" name="whatsapp" type="tel" placeholder="(00) 00000-0000" required>
+                    <p class="resposta">Depende do serviço e do seu endereço. A previsão aparece ao consultar o CEP e escolher a coleta.</p>
+                    <hr>
+                </div>
+
+                <div class="card-perguntas">
+                    <div class="pergunta">
+                        <p>Vocês atendem meu bairro?</p>
+                        <p class="exibe-oculta" onclick="alternarResposta(this)">+</p>
                     </div>
+                    <p class="resposta">Consulte seu CEP para conferir a disponibilidade de coleta e entrega na sua região.</p>
+                    <hr>
                 </div>
-                <div class="campo">
-                    <label for="assunto">Sobre o que vamos conversar?</label>
-                    <select id="assunto" name="assunto" required>
-                        <option value="" selected disabled>Selecione o assunto</option>
-                        <option value="delicados">Peças delicadas</option>
-                        <option value="volumes">Grandes volumes</option>
-                        <option value="cobertura">Cobertura do meu bairro</option>
-                        <option value="outro">Outro assunto</option>
-                    </select>
+
+                <div class="card-perguntas">
+                    <div class="pergunta">
+                        <p>E as peças delicadas?</p>
+                        <p class="exibe-oculta" onclick="alternarResposta(this)">+</p>
+                    </div>
+                    <p class="resposta">Cada tecido pede um cuidado. Informe quais peças precisam de atenção especial para orientarmos sobre o tratamento indicado.</p>
+                    <hr>
                 </div>
-                <div class="campo">
-                    <label for="mensagem">Sua mensagem</label>
-                    <textarea id="mensagem" name="mensagem" placeholder="Conte sua dúvida por aqui…" required></textarea>
+
+                <div class="card-perguntas">
+                    <div class="pergunta">
+                        <p>O preço pode mudar?</p>
+                        <p class="exibe-oculta" onclick="alternarResposta(this)">+</p>
+                    </div>
+                    <p class="resposta">O valor depende do tipo de peça e do cuidado necessário. Para confirmar o orçamento, informe esses detalhes ao fazer o pedido.</p>
+                    <hr>
                 </div>
-                <a class="formulario__link" href="#">Prefere retorno por e-mail? Usar e-mail →</a>
-                <button class="btn btn--primario" type="submit">Enviar minha dúvida →</button>
-                <p class="formulario__aviso">Seus dados serão usados para responder ao contato.<br>Ao enviar, consulte nossa Política de Privacidade.</p>
-            </form>
+
+                <div class="card-perguntas">
+                    <div class="pergunta">
+                        <p>E se uma peça for danificada?</p>
+                        <p class="exibe-oculta" onclick="alternarResposta(this)">+</p>
+                    </div>
+                    <p class="resposta">Entre em contato com o atendimento e envie fotos da peça. Assim, podemos avaliar o ocorrido e orientar você sobre os próximos passos.</p>
+                    <hr>
+                </div>
+
+                 <div class="card-perguntas">
+                    <div class="pergunta">
+                        <p>Como posso pagar?</p>
+                        <p class="exibe-oculta" onclick="alternarResposta(this)">+</p>
+                    </div>
+                    <p class="resposta">Confira as formas de pagamento disponíveis ao finalizar o pedido. Se tiver alguma dúvida, fale com o atendimento.</p>
+                    <hr>
+                </div>
+            </div>
         </section>
+
+        <section id="contato">
+            <div id="contato-left">
+                <h3 class="titulo-secao">06 / VAMOS CONVERSAR</h3>
+                <p class="slogan-secao">Tem uma peça<br>fora da curva?</p>
+                <p id="p1-contato">Delicados, grandes volumes ou dúvidas sobre cobertura. Conte o que você precisa.</p>
+                <p id="p2-contato">Atendimento humano, no horário comercial.<br>Este formulário não agenda uma coleta.</p>
+            </div>
+            
+            <div id="contato-right">
+                <form action="#" method="get" id="formulario">
+                    <div id="linha-form">
+                        <div class="campo-form">
+                            <label for="nome">Como você se chama?</label>
+                            <input type="text" placeholder="Seu nome" id="nome" name="nome" required>
+                        </div>
+                        
+                        <div class="campo-form">
+                            <label for="telefone">Telefone para retorno</label>
+                            <input type="tel" placeholder="(00) 0000-0000" id="telefone" name="telefone" pattern="^\(?\d{2}\)?\s?(?:9\d{4}|\d{4})-?\d{4}$" required oninput="formatarTelefone(this)">
+                        </div>
+                    </div>
+
+                    <div class="campo-form">
+                        <label for="assunto">Sobre o que vamos conversar?</label>
+                        <input type="text" placeholder="Digite o assunto" id="assunto" name="assunto" required>
+                    </div>
+
+                    <div class="campo-form">
+                        <label for="mensagem">Sua mensagem</label>
+                        <textarea id="mensagem" name="mensagem" placeholder="Conte sua dúvida aqui" required></textarea>
+                    </div>
+
+                    <input type="submit" value="Enviar minha dúvida →" id="botao">
+                </form>
+                
+            </div>
+        </section>
+
+        <footer>
+            <div id="footer-left">
+                <h3>A próxima folga<br>é sua. Não da roupa.</h3>
+                <p>Deixa a pilha com a gente.</p>
+            </div>
+            <div id="footer-right">
+                <div class="botao-footer">
+                    <a href="#doseujeito">Simular minha coleta  <i class="fa-solid fa-square-arrow-up-right"></i></a>
+                </div>
+
+                <div class="botao-footer">
+                    <a href="#">Voltar para o início   <i class="fa-solid fa-square-arrow-up-right"></i></a>
+                </div>
+            </div>
+        </footer>
     </main>
 
-    <!-- ===== Rodapé ===== -->
-    <footer class="rodape">
-        <div class="rodape__cta">
-            <div class="rodape__chamada">
-                <h2 class="rodape__titulo">A próxima folga<br>é sua. Não da roupa.</h2>
-                <p class="rodape__subtitulo">Deixa a pilha com a gente.</p>
-            </div>
-            <a class="btn btn--menta" href="#simulador">Simular minha coleta ↗</a>
-        </div>
-        <div class="rodape__base">
-            <p class="rodape__redes">WhatsApp · Instagram</p>
-            <p class="rodape__legal">Privacidade · Termos de serviço</p>
-        </div>
-    </footer>
-    <script src="./assets/js/index.js"></script>
+    <script src="./assets/scripts/script.js"></script>
 </body>
 </html>
