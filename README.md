@@ -1,7 +1,5 @@
 # OnePage
 OnePage responsiva criada como trabalho final da disciplina de Desenvolvimento Web I, da Fatec Araras.
-<<<<<<< HEAD
-=======
 
 ## Informações sobre o projeto
 
@@ -13,4 +11,3 @@ Gabriel Souza Pantuza
 Jeniffer Paloma Guidotte
 João Pedro de Mello 
 Paulo Alexandre de Oliveira
->>>>>>> parent of 62602b3 (Correção dos nomes do grupo)
